@@ -1,0 +1,24 @@
+# AWS Web Server Lab
+
+Proyecto de práctica donde:
+
+- Actualicé un servidor Amazon Linux.
+- Instalé Apache (httpd).
+- Inicié el servicio web.
+- Configuré el firewall.
+- Creé una página HTML básica.
+- Verifiqué el acceso mediante la IP pública.
+
+## Comandos utilizados
+
+sudo yum update -y
+sudo yum install httpd -y
+sudo systemctl start httpd
+sudo firewall-cmd --permanent --add-service=http
+sudo firewall-cmd --reload
+
+<html>
+<body>
+    <h1>Hola, este es un servidor web en Amazon Linux en AWS.</h1>
+</body>
+</html>
